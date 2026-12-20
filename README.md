@@ -39,13 +39,13 @@ flowchart LR
   subgraph Edge["NODE-01 (ESP32-S3 N8R8 · ESP-IDF v5.5.3)"]
     SENS["2× ICM-42688-P (I2C)<br/>ADS1115 + 3× SEN0193"] --> RTOS["FreeRTOS Pipeline<br/>I2C Mutex · CRC32 · 5-State Alarm"]
     RTOS --> SD["MicroSD (Hardened SDSPI)<br/>+ 256 KiB Core Dump + A/B OTA"]
-    RTOS --> UI["1.8&quot; ST7735S TFT<br/>&amp; GPIO6 Buzzer"]
+    RTOS --> UI["1.8 in ST7735S TFT<br/>and GPIO6 Buzzer"]
   end
   subgraph GW["Multi-Device Field Gateway 3.1.1"]
     MQTT["2.4 GHz Hotspot · MQTT 1883<br/>8-Digit Pairing · bbolt Offline Queue"]
   end
   subgraph Cloud["Huawei Cloud Observatory"]
-    API["FastAPI + SQLite<br/>(Gateway Auth · Alarm/Mute API)"] --> WEB["Vue 3 + Three.js<br/>3D Slope Monitoring &amp; Control"]
+    API["FastAPI + SQLite<br/>(Gateway Auth · Alarm/Mute API)"] --> WEB["Vue 3 + Three.js<br/>3D Slope Monitoring + Control"]
   end
   RTOS <-->|"Telemetry / Buzzer State / One-Shot Mute"| MQTT
   MQTT <-->|"HTTPS (Scoped API Key)"| API
