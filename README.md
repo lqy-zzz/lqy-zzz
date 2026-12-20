@@ -78,7 +78,7 @@
 
 - **Producer–Consumer Throughput Mismatch (FreeRTOS + MicroSD)** — Measured **~201 rec/s** sensor acquisition against **~155–157 rec/s** MicroSD append rate during integration testing; introduced bounded I2C waits, explicit error-state preservation (never masking ADC read errors as valid samples), queue high-water/overflow telemetry, and segmented readback checks.
 - **MicroSD Tail-Latency Profiling & Verification Integrity** — Recorded **913.86 ms** max append latency during a 300 s dry test (**61,629 records**, **CRC32 PASS**, **0** I2C/sensor/queue/SD error counters); enforced strict separation between device-side verification (`CAPTURE_CSV_VERIFIED`) and independent host-side file validation (`HOST_FILES_NOT_VERIFIED`).
-- **Multi-Sensor I2C Bring-up & Concurrency Fixes** — Integrated dual `ICM-42688-P` IMUs (`0x68` / `0x69`, `WHO_AM_I = 0x47`) and `ADS1115` (`0x48`, 3× `SEN0193` soil-moisture channels) with I2C mutex protection; isolated and fixed a concurrent counter under-reporting race (`B01`) while keeping unresolved root-cause checks (`AIN2` transient jumps) transparently tracked.
+- **Multi-Sensor I2C Bring-up, Concurrency & Hardware Fault Isolation** — Integrated dual `ICM-42688-P` IMUs (`0x68` / `0x69`, `WHO_AM_I = 0x47`) and `ADS1115` (`0x48`, 3× `SEN0193` soil-moisture channels) with I2C mutex protection; fixed a concurrent counter under-reporting race (`B01`) and resolved the `AIN2` transient-jump fault by replacing the defective `ADS1115` module (confirmed hardware-side defect; exact channel-vs-IC sub-cause not further dissected).
 
 ---
 
