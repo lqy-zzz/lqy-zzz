@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Embedded+%26+IoT+Software+Developer;ESP32-S3+%C2%B7+FreeRTOS+%C2%B7+Embedded+C%2FC%2B%2B;Hardware+Bring-up+%C2%B7+I2C%2FSPI+%C2%B7+MQTT;Sichuan+Normal+University+%C2%B7+Software+Engineering+'25" alt="Typing SVG" />
 </a>
 
-### Hi, I'm **Li Qingyuan (`lqy-zzz`)** 👋
+### Hi, I'm **李青原 (`lqy-zzz`)** 👋
 **Software Engineering @ Sichuan Normal University ('25)**  
 *四川师范大学软件工程本科在读 · 专注 ESP32-S3 / FreeRTOS / 嵌入式 C&C++ 驱动与 IoT 系统研发*
 
