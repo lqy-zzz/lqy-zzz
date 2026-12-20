@@ -5,13 +5,12 @@
 </a>
 
 ### Hi, I'm **Li Qingyuan (`lqy-zzz`)** 👋
-**Software Engineering @ Sichuan Normal University ('25) · Open to Embedded / IoT Software Internships**  
+**Software Engineering @ Sichuan Normal University ('25)**  
 *四川师范大学软件工程本科在读 · 专注 ESP32-S3 / FreeRTOS / 嵌入式 C&C++ 驱动与 IoT 系统研发*
 
 <p>
   <a href="mailto:3057143042@qq.com"><img src="https://img.shields.io/badge/Email-3057143042%40qq.com-0EA5E9?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Focus-Embedded%20%26%20IoT-10B981?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Status-Seeking%20Internship-F59E0B?style=flat-square" alt="Seeking Internship" />
 </p>
 
 </div>
